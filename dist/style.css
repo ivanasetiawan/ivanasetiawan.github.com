@@ -598,6 +598,10 @@ Ensure the default browser behavior of the `hidden` attribute.
   display: inline-block;
 }
 
+.italic {
+  font-style: italic;
+}
+
 .list-disc {
   list-style-type: disc;
 }
